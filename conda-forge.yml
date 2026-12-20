@@ -3,6 +3,6 @@ github:
   tooling_branch_name: main
 conda_forge_output_validation: true
 bot:
-  inspection: update-grayskull
+  inspection: update
 conda_build:
   pkg_format: '2'
